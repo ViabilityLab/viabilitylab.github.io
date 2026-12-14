@@ -8,7 +8,7 @@
   // WhatsApp: номер собирается здесь, чтобы не лежать в HTML открытым текстом (от простых парсеров).
   var wa = document.getElementById('wa');
   if (wa) {
-    var n = ['7', '777', '248', '45', '35'].join('');
+    var n = ['7', '777', '261', '07', '98'].join('');
     var t = 'Здравствуйте! Хочу получить ранний доступ к Viability Lab.';
     wa.href = 'https://wa.me/' + n + '?text=' + encodeURIComponent(t);
     wa.hidden = false;

@@ -1,37 +1,269 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Главная страница</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      background: #f8fafc;
-      color: #0f172a;
-      text-align: center;
-      padding: 20px;
-    }
-    .card {
-      max-width: 560px;
-      background: #ffffff;
-      padding: 40px 32px;
-      border-radius: 16px;
-      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
-    }
-    h1 { margin: 0 0 12px; font-size: 28px; }
-    p { margin: 0; font-size: 16px; line-height: 1.6; color: #475569; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viability Lab — проверка бизнес-гипотез до траты денег</title>
+  <meta name="description" content="Viability Lab — «предполётный симулятор» для бизнес-идей: проверка цены, спроса и сметы на 50 цифровых покупателях. Подготовка к грантовой заявке.">
+  <meta property="og:title" content="Viability Lab">
+  <meta property="og:description" content="Проверьте идею, цену и смету перед подачей грантовой заявки за 15–20 минут.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="card">
-    <h1>Сайт запущен</h1>
-    <p>Страница успешно опубликована на GitHub Pages. Позже этот файл можно заменить на полноценный лендинг.</p>
+
+<header class="nav" id="top">
+  <div class="wrap nav__in">
+    <a class="logo" href="#top" aria-label="Viability Lab">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M8 22 L16 8 L24 22" fill="none" stroke="#06231a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="22" r="2.2" fill="#06231a"/></svg>
+      <span>Viability Lab</span>
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <a href="#problem">Проблема</a>
+      <a href="#how">Как работает</a>
+      <a href="#demo">Демо</a>
+      <a href="#method">Методика</a>
+      <a href="#startup">О стартапе</a>
+      <a class="btn btn--sm" href="#contact">Связаться</a>
+    </nav>
   </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div>
+        <p class="eyebrow">Стартап · Казахстан и Центральная Азия</p>
+        <h1>Проверка бизнес-гипотез <em>до траты денег</em></h1>
+        <p class="lead">Viability Lab — сервис, который заранее показывает, выживет ли ваша идея. Вы описываете проект, а мы за 15–20 минут проверяем три вещи: купят ли, по какой цене и сходится ли экономика.</p>
+        <ul class="hero__points">
+          <li>Спрос: моделируем реакцию 50 цифровых покупателей</li>
+          <li>Цена: считаем коридор между минимальной ценой и потолком, который готов платить рынок</li>
+          <li>Результат: паспорт проекта, презентация и видеоразбор для грантовой заявки или инвестора</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="#contact">Получить ранний доступ</a>
+          <a class="btn btn--ghost" href="#demo">Смотреть демо</a>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <video class="hero__video" controls preload="metadata" playsinline poster="assets/img/hero-poster.jpg">
+          <source src="assets/video/demo.mp4" type="video/mp4">
+          Ваш браузер не поддерживает видео.
+        </video>
+        <figcaption>Разбор паспорта проекта Viability Lab, 5 минут</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="sec" id="problem">
+    <div class="wrap">
+      <h2>Почему заявки и идеи проваливаются</h2>
+      <div class="grid3">
+        <article class="card">
+          <h3>ИИ-помощники хвалят всё</h3>
+          <p>Универсальные чат-боты соглашаются с любой идеей и не знают казахстанских налогов, реалий Kaspi и требований местных грантов.</p>
+        </article>
+        <article class="card">
+          <h3>Консультант стоит дорого</h3>
+          <p>Финансист или бизнес-консультант стоит 50 000–250 000 ₸. Ошибка в цене или забытые налоги — это потеря сбережений или отказ комиссии.</p>
+        </article>
+        <article class="card">
+          <h3>Цифры на глаз</h3>
+          <p>Цену и спрос часто берут «с потолка» или копируют у конкурентов. Комиссия или инвестор быстро видят, что расчёт ничем не подтверждён.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="sec sec--alt" id="how">
+    <div class="wrap">
+      <h2>Как это работает</h2>
+      <ol class="steps">
+        <li>
+          <span class="steps__n">1</span>
+          <h3>Моделирование спроса</h3>
+          <p>50 реалистичных цифровых покупателей проходят 4 волны обсуждения: от первых энтузиастов до итогового совета. Получаем потолок цены <b>P<sub>max</sub></b>.</p>
+        </li>
+        <li>
+          <span class="steps__n">2</span>
+          <h3>Аудит плана и минимальная цена</h3>
+          <p>5 цифровых экспертов проверяют бизнес-план и смету по стандартам РК. Считаем <b>P<sub>min</sub></b> — цену, ниже которой бизнес убыточен.</p>
+        </li>
+        <li>
+          <span class="steps__n">3</span>
+          <h3>«Ножницы жизнеспособности»</h3>
+          <p>Сводим экономику и спрос на одном графике: зелёный коридор (всё сходится), жёлтая зона (на грани) или красная зона, где минимальная цена выше той, что готов платить рынок.</p>
+        </li>
+        <li>
+          <span class="steps__n">4</span>
+          <h3>Паспорт, презентация и видеоразбор</h3>
+          <p>Вы получаете паспорт проекта с подробным описанием и разбором, презентацию и видеоразбор простым языком: что показал расчёт, где слабые места и что исправить.</p>
+        </li>
+      </ol>
+
+      <figure class="scissors" aria-label="Схема: зелёный коридор между минимальной ценой и потолком цены">
+        <svg viewBox="0 0 640 260" role="img">
+          <title>Цена: убыток ниже P min, зелёный коридор между P min и P max, рынок не купит выше P max</title>
+          <!-- ось цены -->
+          <defs><marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--muted)"/></marker></defs>
+          <line x1="56" y1="240" x2="56" y2="16" class="ax" marker-end="url(#arr)"/>
+          <text x="16" y="130" class="t" transform="rotate(-90 16 130)" text-anchor="middle">Цена, ₸</text>
+          <!-- зоны -->
+          <rect x="56" y="16" width="564" height="64" fill="var(--bad)" opacity=".10"/>
+          <rect x="56" y="80" width="564" height="25" fill="var(--warn)" opacity=".26"/>
+          <rect x="56" y="105" width="564" height="40" fill="var(--ok)" opacity=".22"/>
+          <rect x="56" y="145" width="564" height="25" fill="var(--warn)" opacity=".26"/>
+          <rect x="56" y="170" width="564" height="70" fill="var(--bad)" opacity=".10"/>
+          <line x1="56" y1="80" x2="620" y2="80" class="l-max"/>
+          <line x1="56" y1="170" x2="620" y2="170" class="l-min"/>
+          <text x="72" y="62" class="t t-max">P max — потолок: выше этой цены рынок не купит</text>
+          <text x="72" y="36" class="t">Зона «слишком дорого»</text>
+          <text x="72" y="97" class="t t-warn">Жёлтая зона: цена у потолка, спрос хрупкий</text>
+          <text x="338" y="130" class="t t-ok" text-anchor="middle">Зелёный коридор: бизнес зарабатывает и рынок платит</text>
+          <text x="72" y="162" class="t t-warn">Жёлтая зона: тонкая маржа, бизнес на грани</text>
+          <text x="72" y="192" class="t t-min">P min — пол: ниже этой цены бизнес в убытке</text>
+          <text x="72" y="228" class="t">Зона убытка</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- DIRECTIONS -->
+  <section class="sec" id="directions">
+    <div class="wrap">
+      <h2>Три направления</h2>
+      <div class="grid3">
+        <article class="card">
+          <h3>B2C</h3>
+          <p>Предпринимателям и заявителям: проверить идею, цену и смету до вложения денег и получить паспорт проекта.</p>
+        </article>
+        <article class="card">
+          <h3>B2B</h3>
+          <p>Агентствам, консультантам, акселераторам и вузам: проверять проекты потоком и показывать клиентам понятный разбор.</p>
+        </article>
+        <article class="card">
+          <h3>B2G</h3>
+          <p>Институтам развития и грантовым операторам: единый подход к первичной проверке заявок.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section class="sec" id="demo">
+    <div class="wrap">
+      <h2>Как выглядит результат</h2>
+      <p class="sub">Паспорт проекта: диагностика без лести и конкретный план исправлений. Ниже фрагменты реального прогона на самом Viability Lab. «Покупатели» в нём — цифровые персоны.</p>
+      <div class="shots">
+        <figure><img src="assets/img/passport-1.jpg" alt="Паспорт: оценка готовности к рынку 62 из 100 и три главных вывода" loading="lazy"><figcaption>Вердикт и главные выводы</figcaption></figure>
+        <figure><img src="assets/img/passport-2.jpg" alt="График индекса рекомендаций по четырём волнам общения" loading="lazy"><figcaption>Динамика по 4 волнам</figcaption></figure>
+        <figure><img src="assets/img/passport-3.jpg" alt="Коридор приемлемых цен и из чего сложился потолок цены" loading="lazy"><figcaption>Ценовой коридор и потолок цены</figcaption></figure>
+        <figure><img src="assets/img/passport-4.jpg" alt="Оценка по 8 ключевым сторонам бизнеса" loading="lazy"><figcaption>Оценка по 8 осям жизнеспособности</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD: принципы и честные ограничения. Формулы, промпты и пороги на сайт не выносим. -->
+  <section class="sec sec--alt" id="method">
+    <div class="wrap">
+      <h2>Методика и ограничения</h2>
+      <p class="sub">Говорим прямо, что модель умеет и чего не умеет.</p>
+      <div class="grid2">
+        <article class="card">
+          <h3>Что это</h3>
+          <p>Стресс-тест идеи до вложений. Показывает слабые места в цене, смете и расчётах проекта. Это не прогноз продаж.</p>
+        </article>
+        <article class="card">
+          <h3>Кто такие «покупатели»</h3>
+          <p>50 цифровых персон, настроенных под экономику Казахстана: доходы, города, налоги, привычки. Их ответы — моделирование, а не замена живых интервью и тестовых продаж.</p>
+        </article>
+        <article class="card">
+          <h3>Что показывает результат</h3>
+          <p>Коридор цены между P<sub>min</sub> и P<sub>max</sub>, главные возражения и барьеры доверия. Точную выручку модель не обещает.</p>
+        </article>
+        <article class="card">
+          <h3>Что проверять отдельно</h3>
+          <p>Живую конверсию и готовность платить — в тестовых продажах. Паспорт подсказывает, как сделать это за неделю.</p>
+        </article>
+      </div>
+      <p class="muted method__note">В расчётах используются открытые подходы, в том числе метод ценовых порогов Ван Вестендорпа. Подробное описание методики для экспертов и комиссий — по запросу.</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS: только реальные отзывы с разрешения авторов. Цитаты цифровых персон из паспорта отзывами НЕ являются. -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <h2>Отзывы</h2>
+      <p class="sub">Что говорят предприниматели, акселераторы и эксперты, которые попробовали Viability Lab.</p>
+      <div class="grid3">
+        <figure class="card quote">
+          <blockquote><p><span class="todo">[текст отзыва — 1–2 предложения, только с разрешения автора]</span></p></blockquote>
+          <figcaption><b><span class="todo">[Имя]</span></b><br><span class="muted"><span class="todo">[роль, организация]</span></span></figcaption>
+        </figure>
+        <figure class="card quote">
+          <blockquote><p><span class="todo">[текст отзыва]</span></p></blockquote>
+          <figcaption><b><span class="todo">[Имя]</span></b><br><span class="muted"><span class="todo">[роль, организация]</span></span></figcaption>
+        </figure>
+        <figure class="card quote">
+          <blockquote><p><span class="todo">[текст отзыва]</span></p></blockquote>
+          <figcaption><b><span class="todo">[Имя]</span></b><br><span class="muted"><span class="todo">[роль, организация]</span></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STARTUP -->
+  <section class="sec sec--alt" id="startup">
+    <div class="wrap">
+      <h2>О стартапе</h2>
+      <div class="grid3">
+        <article class="card">
+          <h3>Кто мы</h3>
+          <p>Команда и миссия. <span class="todo">[заполнить]</span></p>
+        </article>
+        <article class="card">
+          <h3>Рынок</h3>
+          <p>Предприниматели, акселераторы, вузы и институты развития Казахстана и Центральной Азии. <span class="todo">[уточнить цифры для заявки]</span></p>
+        </article>
+        <article class="card">
+          <h3>Статус</h3>
+          <p>MVP: рабочий продукт, который проходит полный цикл от плана до паспорта.</p>
+          <ul class="facts">
+            <li>Чат-верификатор анкеты: помогает правильно заполнить поля</li>
+            <li><b>50</b> цифровых покупателей</li>
+            <li><b>4</b> волны моделирования спроса</li>
+            <li><b>8</b> осей жизнеспособности</li>
+            <li><b>15–20 минут</b> от плана до паспорта</li>
+            <li><b>214</b> автотестов проходят в контрольной проверке</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact">
+    <div class="wrap contact">
+      <h2>Получить ранний доступ</h2>
+      <p class="sub">Напишите нам в WhatsApp — расскажем о пилоте и пришлём демо.</p>
+      <p><a class="btn" id="wa" href="#contact" rel="noopener" target="_blank" hidden>Написать в WhatsApp</a></p>
+      <noscript><p class="muted">Для кнопки связи включите JavaScript в браузере.</p></noscript>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© <span id="y">2026</span> Viability Lab</span>
+    <span class="muted">Прототип. Оценки носят ориентировочный характер.</span>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>
